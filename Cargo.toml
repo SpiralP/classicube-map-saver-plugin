@@ -10,4 +10,4 @@ crate-type = ["cdylib"]
 [dependencies]
 anyhow = "=1.0.105"
 classicube-helpers = { git = "https://github.com/SpiralP/rust-classicube-helpers.git", branch = "main" }
-classicube-sys = "=6.0.4"
+classicube-sys = "=7.0.0"
